@@ -19,12 +19,10 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center"><h2>~92%</h2><strong>Classification accuracy</strong><br><sub>AI inquiry evaluation at Citigroup</sub></td>
-    <td width="50%" align="center"><h2>~30%</h2><strong>Less manual triage</strong><br><sub>Model-assisted operations workflow</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><h2>32%</h2><strong>Lower API response time</strong><br><sub>Query optimization at Neudesic</sub></td>
-    <td align="center"><h2>2,000+</h2><strong>Daily users supported</strong><br><sub>Enterprise web applications</sub></td>
+    <td width="25%" align="center" valign="top"><h2>~92%</h2><strong>Classification accuracy</strong><br><sub>AI evaluation at Citigroup</sub></td>
+    <td width="25%" align="center" valign="top"><h2>~30%</h2><strong>Less manual triage</strong><br><sub>Model-assisted workflow</sub></td>
+    <td width="25%" align="center" valign="top"><h2>32%</h2><strong>Lower API response time</strong><br><sub>Query optimization at Neudesic</sub></td>
+    <td width="25%" align="center" valign="top"><h2>2,000+</h2><strong>Daily users supported</strong><br><sub>Enterprise web applications</sub></td>
   </tr>
 </table>
 
